@@ -1,1 +1,1 @@
-# Community Network & Programming
+# Community of Network & Programming
