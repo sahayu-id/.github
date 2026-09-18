@@ -1,4 +1,4 @@
-# Community of Network & Programming
+# Community of Networking & Programming
 
 Ini adalah komunitas saling berbagi pengetahuan seputar dunia tekonologi.
 
