@@ -9,7 +9,7 @@ We believe everyone has the potential to learn, grow, and contribute. Through co
 ## Focus Areas
 
 - **Software Development** — Web, Mobile, Design, and Game Development.
-- **Networking** — Cyber Security and Cloud Engineer.
+- **Networking** — Cybersecurity and Cloud Engineer.
 - **General Technology** — Internet of Things (IoT).
 - **Creative Fields** — Exploring other interests and areas of knowledge.
 
